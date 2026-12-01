@@ -53,7 +53,7 @@ select:focus {
     gap: 14px;
 }
 
-button {
+.button {
     width: 60%;
     padding: 12px 0;
     font-size: 16px;
@@ -263,3 +263,25 @@ footer a:hover {
     color: #555;
     font-size: 14px;
 }
+
+.detail-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 26px;
+    background: transparent;
+    color: #007bff;
+    border: 2px solid #007bff;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.detail-button:hover {
+    background: #007bff;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+
